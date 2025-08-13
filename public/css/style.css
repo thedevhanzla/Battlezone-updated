@@ -1,0 +1,463 @@
+  
+      /* Index File's css starts here */
+      :root {
+            --primary: #FF6B00; 
+            --secondary: #0F1923; 
+            --accent: #FFD700;
+            --light: #F8F9FA;
+            --dark: #0A0E13;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark);
+            color: white;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, .nav-brand {
+            font-family: 'Oxanium', sans-serif;
+            font-weight: 700;
+        }
+        
+        .bg-primary {
+            background-color: var(--primary) !important;
+        }
+        
+        .text-primary {
+            color: var(--primary) !important;
+        }
+        
+        .text-accent {
+            color: var(--accent) !important;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary);
+            font-weight: 600;
+            padding: 12px 30px;
+        }
+        
+        .btn-primary:hover {
+            background-color: #E05A00;
+            border-color: #E05A00;
+            transform: translateY(-2px);
+        }
+   
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(15, 25, 35, 0.9), rgba(10, 14, 19, 0.95)), 
+                        url('https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            position: relative;
+        }
+        
+        .hero-content {
+            padding-top: 20vh;
+        }
+        
+        .hero-badge {
+            background: rgba(255, 107, 0, 0.2);
+            border: 1px solid var(--primary);
+            border-radius: 50px;
+            padding: 8px 20px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        
+        /* Features */
+        .feature-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            height: 100%;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.1);
+            border-color: var(--primary);
+        }
+        
+        /* Tournament Cards */
+        .tournament-card {
+            background: linear-gradient(135deg, #1A222C 0%, #0F1923 100%);
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .tournament-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(255, 107, 0, 0.2);
+        }
+        
+        .prize-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--accent);
+            color: black;
+            font-weight: bold;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 14px;
+        }
+       .dropdown-menu {
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.4s ease;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #0F1923;
+    width: max-content;
+    padding: 20px;
+    border-radius: 5px;
+    border-bottom: 5px solid rgb(162, 0, 0);
+    font-family: 'Poppins', sans-serif;
+    display: none;
+   }
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+    visibility: visible;
+    transform: translateY(0px);
+}
+
+.dropdown-menu a {
+    color: #aaa;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: block;
+    margin-bottom: 5px;
+    background-color: transparent; /* Ensure no background */
+}
+
+.dropdown-menu a:hover {
+    color: var(--primary);
+    background-color: transparent; /* Remove white background on hover */
+    padding-left: 5px;
+}
+        
+        /* Animations */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        /* Countdown */
+        .countdown-box {
+            background: rgba(255,255,255,0.05);
+            border-radius: 5px;
+            padding: 15px;
+            text-align: center;
+            min-width: 70px;
+        }
+        
+        /* Testimonials */
+        .testimonial-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+            border-left: 3px solid var(--primary);
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #1A222C 0%, #0F1923 100%);
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,107,0,0.1) 0%, rgba(255,107,0,0) 70%);
+            z-index: -1;
+            animation: rotate 20s linear infinite;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Footer */
+        .footer-links a {
+            color: #aaa;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+        
+        /* Animations */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+/* User Authentication file's css */
+
+
+  :root {
+            --primary: #FF6B00; /* BattleZone orange */
+            --secondary: #0F1923; /* Dark blue */
+            --accent: #FFD700; /* Gold */
+            --text: #FFFFFF;
+            --background: #0A0E13;
+            --card-bg: #1A222C;
+            --border: #334155;
+            --error: #EF4444;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+       .user-authentication-body {
+            background: linear-gradient(rgba(10, 14, 19, 0.95), rgba(10, 14, 19, 0.95)), 
+                        url('https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #parent-authContainer {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: rgba(15, 25, 35, 0.9);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .logo span {
+            color: var(--text);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .btn {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 5px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #E05A00;
+            transform: translateY(-3px);
+        }
+
+        /* Auth Container */
+        .auth-container {
+            background-color: rgba(26, 34, 44, 0.9);
+            border-radius: 10px;
+            width: 100%;
+            max-width: 400px;
+            margin: 2rem auto;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .auth-header {
+            padding: 1.5rem;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .auth-header h2 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .auth-content {
+            padding: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text);
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.75rem;
+            background-color: var(--background);
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            color: var(--text);
+            padding-right: 40px;
+        }
+
+        .password-toggle {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: var(--text);
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .btn-auth {
+            width: 100%;
+            padding: 0.75rem;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-auth:hover {
+            background-color: #E05A00;
+        }
+
+        .form-footer {
+            margin-top: 1rem;
+            text-align: center;
+            color: #AAAAAA;
+        }
+
+        .form-footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .form-footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--secondary);
+            padding: 2rem 0;
+            text-align: center;
+            margin-top: auto;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-content a {
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .footer-content a:hover {
+            color: var(--primary);
+        }
+
+        .copyright {
+            color: #AAAAAA;
+            font-size: 0.875rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            .auth-container {
+                margin: 1rem auto;
+            }
+        }
+
+
+        /* Balance box styling */
